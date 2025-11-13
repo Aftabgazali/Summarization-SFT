@@ -1,0 +1,9 @@
+seq_len: 512
+micro_batch_size: 1
+grad_accum: 32
+lr: 2.0e-4
+warmup_ratio: 0.05
+epochs: 1
+optimizer: paged_adamw_8bit
+grad_clip: 1.0
+checkpoint_interval_steps: 200

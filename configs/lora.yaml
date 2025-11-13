@@ -1,0 +1,6 @@
+model: microsoft/Phi-3-mini-4k-instruct
+rank: 4
+alpha: 16
+dropout: 0.05
+targets: [o_proj, down_proj]
+precision: fp16

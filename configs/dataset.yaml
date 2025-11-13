@@ -1,0 +1,6 @@
+name: dolly
+task: summarization_only
+max_total_tokens: 512
+max_answer_tokens: 160
+minhash_threshold: 0.85
+val_frac: 0.05

@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+.huggingface/
+.cache/
+
+# data & logs
+data/**
+!data/README.md
+logs/**
+
+# model artifacts
+models/checkpoints/**
+# keep adapters
+#models/adapters/**
